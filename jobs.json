@@ -1,0 +1,108 @@
+{
+ "generated_at": "2026-12-05T20:30:21+00:00",
+ "boards": 90,
+ "count": 5,
+ "jobs": [
+  {
+   "key": "ashby:snowflake:6c1db466-b22f-4f44-afd2-ff9895cec221",
+   "ats": "ashby",
+   "company": "Snowflake",
+   "title": "Sales Development Representative Intern (Summer 2027, Toronto)",
+   "location": "CA-Ontario-Toronto",
+   "locations": [
+    "CA-Ontario-Toronto",
+    "Canada"
+   ],
+   "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221",
+   "posted_at": "2026-11-30",
+   "tags": [
+    "internship",
+    "seasonal",
+    "intern"
+   ],
+   "snippet": "...ent and Operations. We are looking for talent who is willing to grow in their commercial career, step-by-step.\n\n\n\n\nWHAT WE OFFER:\n\n - Paid, full-time internships in the heart of the software industry\n\n - Post-internship career opportunities (full-time and/or additional internships)\n\n - Exposure to a...",
+   "is_new": false,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "key": "greenhouse:roblox:8386080",
+   "ats": "greenhouse",
+   "company": "Roblox",
+   "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+   "location": "Vancouver, British Columbia, Canada",
+   "locations": [
+    "Vancouver, British Columbia, Canada"
+   ],
+   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "posted_at": "2026-11-18",
+   "tags": [
+    "internship",
+    "seasonal",
+    "Game",
+    "intern"
+   ],
+   "snippet": "...action, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. As a Software Engineer Intern on our Engine team, you will be mentored by industry veterans from the video game and real-time simulation sectors. Over 12 weeks, we will prov...",
+   "is_new": false,
+   "first_seen": "2026-11-18"
+  },
+  {
+   "key": "greenhouse:stripe:8332683",
+   "ats": "greenhouse",
+   "company": "Stripe",
+   "title": "Product Design Intern",
+   "location": "Toronto",
+   "locations": [
+    "Toronto"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+   "posted_at": "2026-11-05",
+   "tags": [
+    "internship",
+    "intern"
+   ],
+   "snippet": "...(especially the new and innovative ones), we think that Stripe is one of the very best places to learn about how the world works. About the Team Our internship program is structured to provide interns with the opportunity to work on real projects that our customers urgently need. In this role you w...",
+   "is_new": false,
+   "first_seen": "2026-11-06"
+  },
+  {
+   "key": "greenhouse:stripe:8333122",
+   "ats": "greenhouse",
+   "company": "Stripe",
+   "title": "Master's Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "locations": [
+    "Toronto"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "posted_at": "2026-10-30",
+   "tags": [
+    "internship",
+    "machine learning",
+    "intern"
+   ],
+   "snippet": "...recedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. What you’ll do About the internship Stripe's Applied ML, Data Science, Risk, and Payments organizations are excited to offer Master's machine learning engineering internships...",
+   "is_new": false,
+   "first_seen": "2026-10-30"
+  },
+  {
+   "key": "greenhouse:stripe:8328664",
+   "ats": "greenhouse",
+   "company": "Stripe",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "locations": [
+    "Toronto"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "posted_at": "2026-10-30",
+   "tags": [
+    "internship",
+    "machine learning",
+    "intern"
+   ],
+   "snippet": "...recedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. What you’ll do About the internship Stripe's Applied ML, Data Science, Risk, and Payments organizations are excited to offer PhD machine learning engineering internships for t...",
+   "is_new": false,
+   "first_seen": "2026-10-30"
+  }
+ ]
+}
